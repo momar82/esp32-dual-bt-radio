@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="tealBadge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="indigoBadge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="spkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+    <filter id="pillShadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#06B6D4"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#F97316"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#8B5CF6"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="660" rx="20" fill="url(#bgGrad)"/>
+
+  <!-- Title -->
+  <text x="600" y="42" text-anchor="middle" font-size="24" font-weight="800" fill="#0F172A">Dual-ESP32 UART Bridge Wiring Diagram (WROOM-32 + NodeMCU-32S)</text>
+  <text x="600" y="66" text-anchor="middle" font-size="13.5" font-weight="500" fill="#475569">4 Short Jumper Wires (≤ 20 cm) • 921600 baud UART2 + Hardware RTS/CTS • Power OFF Before Wiring</text>
+
+  <!-- ================= BOARD #2 CARD (LEFT) ================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="34" y="88" width="268" height="538" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+  <rect x="54" y="106" width="228" height="36" rx="18" fill="url(#tealBadge)"/>
+  <text x="168" y="129" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Board #2: Wi-Fi ESP32</text>
+  <text x="168" y="160" text-anchor="middle" font-size="12" font-weight="600" fill="#0F766E">ESP32-WROOM-32 DevKit (No BT)</text>
+
+  <!-- Board #2 PCB -->
+  <rect x="78" y="176" width="180" height="360" rx="12" fill="#1E293B" stroke="#0F172A" stroke-width="2"/>
+  <!-- PCB Antenna -->
+  <path d="M 118 212 L 118 190 L 132 190 L 132 206 L 146 206 L 146 190 L 160 190 L 160 206 L 174 206 L 174 190 L 188 190 L 188 206 L 202 206 L 202 190 L 218 190 L 218 212" fill="none" stroke="#D97706" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Metal Shield -->
+  <rect x="108" y="220" width="120" height="122" rx="6" fill="url(#metalGrad)" stroke="#64748B" stroke-width="1.5"/>
+  <text x="168" y="274" text-anchor="middle" font-size="13" font-weight="800" fill="#1E293B">ESP-WROOM-32</text>
+  <text x="168" y="294" text-anchor="middle" font-size="11" font-weight="600" fill="#0F766E">Wi-Fi Fetcher</text>
+  <text x="168" y="312" text-anchor="middle" font-size="10.5" fill="#475569">107 KB Ring</text>
+  <!-- USB Port & Buttons -->
+  <rect x="142" y="514" width="52" height="24" rx="4" fill="#94A3B8" stroke="#475569" stroke-width="1.5"/>
+  <text x="168" y="530" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0F172A">USB</text>
+  <rect x="108" y="494" width="20" height="16" rx="3" fill="#CBD5E1"/>
+  <rect x="208" y="494" width="20" height="16" rx="3" fill="#CBD5E1"/>
+  <text x="118" y="489" text-anchor="middle" font-size="8.5" fill="#94A3B8">EN</text>
+  <text x="218" y="489" text-anchor="middle" font-size="8.5" fill="#94A3B8">BOOT</text>
+
+  <!-- Board #2 Left Pins (decorative + VIN) -->
+  <g fill="#FBBF24" stroke="#92400E" stroke-width="1">
+    <circle cx="90" cy="210" r="4.5"/><circle cx="90" cy="236" r="4.5"/><circle cx="90" cy="262" r="4.5"/>
+    <circle cx="90" cy="288" r="4.5"/><circle cx="90" cy="314" r="4.5"/><circle cx="90" cy="340" r="4.5"/>
+    <circle cx="90" cy="366" r="4.5"/><circle cx="90" cy="392" r="4.5"/><circle cx="90" cy="418" r="4.5"/>
+    <circle cx="90" cy="444" r="4.5"/><circle cx="90" cy="470" r="4.5"/>
+    <circle cx="90" cy="496" r="5.5" fill="#EF4444" stroke="#991B1B"/>
+  </g>
+  <!-- Board #2 Right Pins (active UART + GND) -->
+  <g fill="#FBBF24" stroke="#92400E" stroke-width="1">
+    <circle cx="246" cy="210" r="4.5"/><circle cx="246" cy="236" r="4.5"/>
+    <circle cx="246" cy="264" r="6" fill="#06B6D4" stroke="#155E75"/>
+    <circle cx="246" cy="322" r="6" fill="#F97316" stroke="#9A3412"/>
+    <circle cx="246" cy="380" r="6" fill="#8B5CF6" stroke="#5B21B6"/>
+    <circle cx="246" cy="438" r="6" fill="#0F172A" stroke="#CBD5E1"/>
+    <circle cx="246" cy="496" r="4.5"/>
+  </g>
+  <!-- Board #2 Pin Silk Labels -->
+  <text x="234" y="268" text-anchor="end" font-size="10.5" font-weight="700" fill="#67E8F9">TX2 (17)</text>
+  <text x="234" y="326" text-anchor="end" font-size="10.5" font-weight="700" fill="#FDBA74">RX2 (16)</text>
+  <text x="234" y="384" text-anchor="end" font-size="10.5" font-weight="700" fill="#DDD6FE">D18 (CTS)</text>
+  <text x="234" y="442" text-anchor="end" font-size="10.5" font-weight="700" fill="#E2E8F0">GND</text>
+  <text x="102" y="500" text-anchor="start" font-size="10.5" font-weight="700" fill="#FCA5A5">VIN (5V)</text>
+  <text x="168" y="576" text-anchor="middle" font-size="11" fill="#64748B">WROVER w/ PSRAM:</text>
+  <text x="168" y="593" text-anchor="middle" font-size="11" font-weight="600" fill="#0F766E">TX26 • RX25 • CTS27</text>
+
+  <!-- ================= BOARD #1 CARD (MIDDLE) ================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="614" y="88" width="268" height="538" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+  <rect x="634" y="106" width="228" height="36" rx="18" fill="url(#indigoBadge)"/>
+  <text x="748" y="129" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Board #1: NodeMCU-32S</text>
+  <text x="748" y="160" text-anchor="middle" font-size="12" font-weight="600" fill="#4338CA">Bluetooth A2DP/AVRCP (No Wi-Fi)</text>
+
+  <!-- Board #1 PCB -->
+  <rect x="658" y="176" width="180" height="360" rx="12" fill="#1E293B" stroke="#0F172A" stroke-width="2"/>
+  <path d="M 698 212 L 698 190 L 712 190 L 712 206 L 726 206 L 726 190 L 740 190 L 740 206 L 754 206 L 754 190 L 768 190 L 768 206 L 782 206 L 782 190 L 798 190 L 798 212" fill="none" stroke="#D97706" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="688" y="220" width="120" height="122" rx="6" fill="url(#metalGrad)" stroke="#64748B" stroke-width="1.5"/>
+  <text x="748" y="274" text-anchor="middle" font-size="13" font-weight="800" fill="#1E293B">ESP32-D0WDQ6</text>
+  <text x="748" y="294" text-anchor="middle" font-size="11" font-weight="600" fill="#4338CA">BT Audio Player</text>
+  <text x="748" y="312" text-anchor="middle" font-size="10.5" fill="#475569">56 KB MP3 Ring</text>
+  <rect x="722" y="514" width="52" height="24" rx="4" fill="#94A3B8" stroke="#475569" stroke-width="1.5"/>
+  <text x="748" y="530" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0F172A">USB</text>
+  <rect x="688" y="494" width="20" height="16" rx="3" fill="#CBD5E1"/>
+  <rect x="788" y="494" width="20" height="16" rx="3" fill="#CBD5E1"/>
+  <text x="698" y="489" text-anchor="middle" font-size="8.5" fill="#94A3B8">EN</text>
+  <text x="798" y="489" text-anchor="middle" font-size="8.5" fill="#94A3B8">BOOT</text>
+
+  <!-- Board #1 Left Pins (connected targets) -->
+  <g fill="#FBBF24" stroke="#92400E" stroke-width="1">
+    <circle cx="670" cy="210" r="4.5"/><circle cx="670" cy="236" r="4.5"/>
+    <circle cx="670" cy="264" r="6" fill="#06B6D4" stroke="#155E75"/>
+    <circle cx="670" cy="322" r="6" fill="#F97316" stroke="#9A3412"/>
+    <circle cx="670" cy="380" r="6" fill="#8B5CF6" stroke="#5B21B6"/>
+    <circle cx="670" cy="438" r="6" fill="#0F172A" stroke="#CBD5E1"/>
+    <circle cx="670" cy="496" r="5.5" fill="#EF4444" stroke="#991B1B"/>
+  </g>
+  <!-- Board #1 Right Pins (decorative) -->
+  <g fill="#FBBF24" stroke="#92400E" stroke-width="1">
+    <circle cx="826" cy="210" r="4.5"/><circle cx="826" cy="236" r="4.5"/><circle cx="826" cy="262" r="4.5"/>
+    <circle cx="826" cy="288" r="4.5"/><circle cx="826" cy="314" r="4.5"/><circle cx="826" cy="340" r="4.5"/>
+    <circle cx="826" cy="366" r="4.5"/><circle cx="826" cy="392" r="4.5"/><circle cx="826" cy="418" r="4.5"/>
+    <circle cx="826" cy="444" r="4.5"/><circle cx="826" cy="470" r="4.5"/><circle cx="826" cy="496" r="4.5"/>
+  </g>
+  <!-- Board #1 Pin Labels -->
+  <text x="682" y="268" text-anchor="start" font-size="10.5" font-weight="700" fill="#67E8F9">IO16 (RX2)</text>
+  <text x="682" y="326" text-anchor="start" font-size="10.5" font-weight="700" fill="#FDBA74">IO17 (TX2)</text>
+  <text x="682" y="384" text-anchor="start" font-size="10.5" font-weight="700" fill="#DDD6FE">IO18 (RTS)</text>
+  <text x="682" y="442" text-anchor="start" font-size="10.5" font-weight="700" fill="#E2E8F0">GND</text>
+  <text x="682" y="500" text-anchor="start" font-size="10.5" font-weight="700" fill="#FCA5A5">5V / VIN</text>
+  <text x="748" y="576" text-anchor="middle" font-size="11" fill="#64748B">Read exact GPIO numbers</text>
+  <text x="748" y="593" text-anchor="middle" font-size="11" font-weight="600" fill="#4338CA">printed on your PCB silkscreen</text>
+
+  <!-- ================= 4 SIGNAL WIRES + OPTIONAL 5V ================= -->
+  <!-- 1. Cyan: TX17 -> RX16 -->
+  <line x1="252" y1="264" x2="658" y2="264" stroke="#06B6D4" stroke-width="4.5" marker-end="url(#arrowCyan)"/>
+  <g filter="url(#pillShadow)">
+    <rect x="348" y="246" width="218" height="34" rx="17" fill="#ECFEFF" stroke="#06B6D4" stroke-width="2"/>
+  </g>
+  <text x="457" y="261" text-anchor="middle" font-size="12" font-weight="800" fill="#0E7490">Audio Data (921600 baud)</text>
+  <text x="457" y="274" text-anchor="middle" font-size="10" font-weight="600" fill="#155E75">GPIO 17 TX ➔ GPIO 16 RX</text>
+
+  <!-- 2. Orange: RX16 <- TX17 -->
+  <line x1="260" y1="322" x2="664" y2="322" stroke="#F97316" stroke-width="4.5" marker-start="url(#arrowOrange)"/>
+  <g filter="url(#pillShadow)">
+    <rect x="348" y="304" width="218" height="34" rx="17" fill="#FFF7ED" stroke="#F97316" stroke-width="2"/>
+  </g>
+  <text x="457" y="319" text-anchor="middle" font-size="12" font-weight="800" fill="#C2410C">Buttons &amp; HELLO</text>
+  <text x="457" y="332" text-anchor="middle" font-size="10" font-weight="600" fill="#9A3412">GPIO 16 RX ⬅ GPIO 17 TX</text>
+
+  <!-- 3. Purple: CTS18 <- RTS18 -->
+  <line x1="260" y1="380" x2="664" y2="380" stroke="#8B5CF6" stroke-width="4.5" marker-start="url(#arrowPurple)"/>
+  <g filter="url(#pillShadow)">
+    <rect x="348" y="362" width="218" height="34" rx="17" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="2"/>
+  </g>
+  <text x="457" y="377" text-anchor="middle" font-size="12" font-weight="800" fill="#6D28D9">Hardware Flow Control</text>
+  <text x="457" y="390" text-anchor="middle" font-size="10" font-weight="600" fill="#5B21B6">GPIO 18 CTS ⬅ GPIO 18 RTS</text>
+
+  <!-- 4. Black: GND — GND -->
+  <line x1="252" y1="438" x2="664" y2="438" stroke="#1E293B" stroke-width="4.5"/>
+  <g filter="url(#pillShadow)">
+    <rect x="348" y="420" width="218" height="34" rx="17" fill="#F1F5F9" stroke="#334155" stroke-width="2"/>
+  </g>
+  <text x="457" y="435" text-anchor="middle" font-size="12" font-weight="800" fill="#0F172A">Common Ground</text>
+  <text x="457" y="448" text-anchor="middle" font-size="10" font-weight="600" fill="#334155">GND ━━ GND (Required)</text>
+
+  <!-- 5. Optional Red Dashed: VIN — VIN (routed cleanly below PCB #2) -->
+  <path d="M 90 502 L 90 554 L 598 554 L 598 496 L 664 496" fill="none" stroke="#EF4444" stroke-width="3.5" stroke-dasharray="9 6"/>
+  <g filter="url(#pillShadow)">
+    <rect x="318" y="534" width="278" height="40" rx="12" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.8"/>
+  </g>
+  <text x="457" y="551" text-anchor="middle" font-size="11.5" font-weight="800" fill="#B91C1C">Optional 5V: VIN ━━ VIN</text>
+  <text x="457" y="566" text-anchor="middle" font-size="10" font-weight="600" fill="#991B1B">ONLY if 1 USB cable powers both boards!</text>
+
+  <!-- ================= BLUETOOTH LINK & SPEAKER (RIGHT) ================= -->
+  <!-- Bluetooth Waves -->
+  <g fill="none" stroke="#2563EB" stroke-width="4" stroke-linecap="round">
+    <path d="M 898 332 A 22 22 0 0 1 898 368"/>
+    <path d="M 910 320 A 38 38 0 0 1 910 380"/>
+    <path d="M 922 308 A 54 54 0 0 1 922 392"/>
+  </g>
+  <circle cx="944" cy="350" r="22" fill="#2563EB" filter="url(#pillShadow)"/>
+  <path d="M 942 337 L 951 345 L 943 350 L 951 355 L 942 363 L 942 337 M 937 344 L 942 350 L 937 356" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="932" y="395" text-anchor="middle" font-size="11" font-weight="700" fill="#1D4ED8">A2DP + AVRCP</text>
+
+  <!-- Speaker Card -->
+  <g filter="url(#cardShadow)">
+    <rect x="976" y="218" width="194" height="270" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+  <!-- Speaker Body -->
+  <rect x="998" y="266" width="150" height="106" rx="22" fill="url(#spkGrad)"/>
+  <rect x="1008" y="286" width="130" height="74" rx="14" fill="#1E293B"/>
+  <!-- Grille Lines -->
+  <g stroke="#475569" stroke-width="3" stroke-linecap="round">
+    <line x1="1020" y1="302" x2="1126" y2="302"/>
+    <line x1="1020" y1="314" x2="1126" y2="314"/>
+    <line x1="1020" y1="326" x2="1126" y2="326"/>
+    <line x1="1020" y1="338" x2="1126" y2="338"/>
+    <line x1="1020" y1="350" x2="1126" y2="350"/>
+  </g>
+  <!-- Top Control Buttons -->
+  <rect x="1024" y="246" width="28" height="22" rx="7" fill="#0F172A"/>
+  <rect x="1059" y="246" width="28" height="22" rx="7" fill="#0F172A"/>
+  <rect x="1094" y="246" width="28" height="22" rx="7" fill="#0F172A"/>
+  <text x="1038" y="261" text-anchor="middle" font-size="11" fill="#38BDF8">⏮</text>
+  <text x="1073" y="261" text-anchor="middle" font-size="11" fill="#34D399">⏯</text>
+  <text x="1108" y="261" text-anchor="middle" font-size="11" fill="#FB923C">⏭</text>
+
+  <text x="1073" y="404" text-anchor="middle" font-size="15" font-weight="800" fill="#0F172A">Bluetooth Speaker</text>
+  <text x="1073" y="424" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">(e.g. MEIER BT-888)</text>
+  <rect x="996" y="440" width="154" height="30" rx="15" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="1073" y="459" text-anchor="middle" font-size="11" font-weight="700" fill="#1D4ED8">Prev • Play/Pause • Next</text>
+</svg>

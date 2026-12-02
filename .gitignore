@@ -1,0 +1,22 @@
+# Wi-Fi credentials & local secrets (NEVER commit!)
+secrets.h
+**/secrets.h
+
+# PlatformIO build artifacts & IDE files
+.pio/
+**/.pio/
+.vscode/
+**/.vscode/
+
+# Captured serial logs
+*.log
+**/*.log
+
+# macOS / OS files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
